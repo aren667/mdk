@@ -1,0 +1,80 @@
+﻿2026-11-30 01:26:56.795   Log opened. (Time zone: UTC+03:00)
+2026-11-30 01:26:56.795   Setup version: Inno Setup version 7.1.1 (32-bit)
+2026-11-30 01:26:56.795   Original Setup EXE: C:\Users\user\Desktop\Output\ClassroomBooking_Setup_1.0.0.exe
+2026-11-30 01:26:56.795   Setup command line: /SL5="$300406,956779,946688,C:\Users\user\Desktop\Output\ClassroomBooking_Setup_1.0.0.exe" /SPAWNWND=$1505EA /FIRSTWND=$1F056C /LOG=install.log
+2026-11-30 01:26:56.795   Compatibility mode: Yes (DetectorsAdminProtection Installer)
+2026-11-30 01:26:56.795   Windows version: 10.0.26300
+2026-11-30 01:26:56.795   Windows architecture: x64 (64-bit)
+2026-11-30 01:26:56.795   Machine types supported by system: x86 x64
+2026-11-30 01:26:56.795   User privileges: Administrative
+2026-11-30 01:26:56.799   Administrative install mode: Yes
+2026-11-30 01:26:56.799   Install mode root key: HKEY_LOCAL_MACHINE
+2026-11-30 01:26:56.799   64-bit install mode: No
+2026-11-30 01:26:56.799   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-11-30 01:26:56.801   Created protected temporary directory: C:\Users\user\AppData\Local\Temp\is-3OYTB0AYXU.tmp
+2026-11-30 01:27:09.405   Found 1 files to register with RestartManager.
+2026-11-30 01:27:09.405   Calling RestartManager's RmGetList.
+2026-11-30 01:27:09.410   RmGetList finished successfully.
+2026-11-30 01:27:09.410   RestartManager found no applications using one of our files.
+2026-11-30 01:27:09.422   Starting the installation process.
+2026-11-30 01:27:09.425   Creating directory: \\?\D:\ClassroomBooking
+2026-11-30 01:27:09.426   Directory for uninstall files: D:\ClassroomBooking
+2026-11-30 01:27:09.426   Creating new uninstall log: D:\ClassroomBooking\unins000.dat
+2026-11-30 01:27:09.428   -- File entry --
+2026-11-30 01:27:09.430   Dest filename: D:\ClassroomBooking\unins000.exe
+2026-11-30 01:27:09.431   Time stamp of our file: 2026-11-29T22:26:56.516Z
+2026-11-30 01:27:09.432   Installing the file.
+2026-11-30 01:27:09.442   Successfully installed the file.
+2026-11-30 01:27:09.443   -- File entry --
+2026-11-30 01:27:09.444   Dest filename: \\?\D:\ClassroomBooking\ClassroomBooking.exe
+2026-11-30 01:27:09.444   Time stamp of our file: 2026-11-29T22:08:12.000Z
+2026-11-30 01:27:09.444   Installing the file.
+2026-11-30 01:27:09.445   Successfully installed the file.
+2026-11-30 01:27:09.445   -- File entry --
+2026-11-30 01:27:09.446   Dest filename: \\?\D:\ClassroomBooking\ClassroomBooking.exe.config
+2026-11-30 01:27:09.446   Time stamp of our file: 2026-11-29T18:22:38.000Z
+2026-11-30 01:27:09.446   Installing the file.
+2026-11-30 01:27:09.447   Successfully installed the file.
+2026-11-30 01:27:09.447   -- File entry --
+2026-11-30 01:27:09.449   Dest filename: \\?\D:\ClassroomBooking\appsettings.json
+2026-11-30 01:27:09.450   Time stamp of our file: 2026-11-29T18:22:46.000Z
+2026-11-30 01:27:09.450   Installing the file.
+2026-11-30 01:27:09.450   Successfully installed the file.
+2026-11-30 01:27:09.451   -- Icon entry --
+2026-11-30 01:27:09.451   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Classroom Booking.lnk
+2026-11-30 01:27:09.452   Creating the icon.
+2026-11-30 01:27:09.463   Successfully created the icon.
+2026-11-30 01:27:09.469   -- Icon entry --
+2026-11-30 01:27:09.469   Dest filename: C:\Users\Public\Desktop\Classroom Booking.lnk
+2026-11-30 01:27:09.470   Creating the icon.
+2026-11-30 01:27:09.471   Successfully created the icon.
+2026-11-30 01:27:09.478   -- Registry entry --
+2026-11-30 01:27:09.478   Key: HKEY_LOCAL_MACHINE\Software\Classes\.myp\OpenWithProgids
+2026-11-30 01:27:09.478   Value name: ClassroomBooking_Setup_1.0.0.exe.myp
+2026-11-30 01:27:09.478   Creating or opening the key.
+2026-11-30 01:27:09.478   Creating or setting the value.
+2026-11-30 01:27:09.478   Successfully created or set the value.
+2026-11-30 01:27:09.478   -- Registry entry --
+2026-11-30 01:27:09.478   Key: HKEY_LOCAL_MACHINE\Software\Classes\ClassroomBooking_Setup_1.0.0.exe.myp
+2026-11-30 01:27:09.478   Creating or opening the key.
+2026-11-30 01:27:09.478   Creating or setting the value.
+2026-11-30 01:27:09.478   Successfully created or set the value.
+2026-11-30 01:27:09.478   -- Registry entry --
+2026-11-30 01:27:09.478   Key: HKEY_LOCAL_MACHINE\Software\Classes\ClassroomBooking_Setup_1.0.0.exe.myp\DefaultIcon
+2026-11-30 01:27:09.478   Creating or opening the key.
+2026-11-30 01:27:09.478   Creating or setting the value.
+2026-11-30 01:27:09.478   Successfully created or set the value.
+2026-11-30 01:27:09.478   -- Registry entry --
+2026-11-30 01:27:09.478   Key: HKEY_LOCAL_MACHINE\Software\Classes\ClassroomBooking_Setup_1.0.0.exe.myp\shell\open\command
+2026-11-30 01:27:09.478   Creating or opening the key.
+2026-11-30 01:27:09.479   Creating or setting the value.
+2026-11-30 01:27:09.479   Successfully created or set the value.
+2026-11-30 01:27:09.480   Saving uninstall information.
+2026-11-30 01:27:09.480   Creating new uninstall key: HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\{2440EC01-12F3-4C8F-B2ED-8C89767D732D}_is1
+2026-11-30 01:27:09.480   Writing uninstall key values.
+2026-11-30 01:27:09.480   Detected previous non administrative install? No
+2026-11-30 01:27:09.480   Detected previous administrative 64-bit install? No
+2026-11-30 01:27:09.529   Installation process succeeded.
+2026-11-30 01:27:09.532   Need to restart Windows? No
+2026-11-30 01:27:12.047   Deinitializing Setup.
+2026-11-30 01:27:12.059   Log closed.
